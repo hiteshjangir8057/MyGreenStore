@@ -420,7 +420,8 @@ main{min-height:50vh}
 .modal h3{font-size:23px;font-weight:800;margin-bottom:8px}
 .modal p{color:var(--muted);margin-bottom:8px}
 .modal .oid{font-weight:800;color:#111;background:#f3f4f3;display:inline-block;padding:8px 16px;border-radius:8px;margin:8px 0 20px;font-size:15px}
-.modal .mbtns{display:flex;gap:10px}
+.modal .mbtns{display:flex;gap:10px;flex-wrap:wrap}
+.mbtns button{flex:1;min-width:130px}
 .modal .mbtns button{flex:1;padding:14px;border-radius:12px;font-weight:800;font-size:15px}
 .modal .mbtns .m-primary{background:var(--green);color:#fff}
 .modal .mbtns .m-ghost{border:2px solid var(--border);background:#fff}
@@ -726,6 +727,107 @@ html{scroll-behavior:smooth}
 .pdp-step b{min-width:36px;text-align:center;font-size:16.5px}
 .pdp-step b.pop{animation:qtyPop .32s ease}
 
+
+/* ===== AUTH: LOGIN / REGISTER ===== */
+.auth-wrap{max-width:470px;margin:34px auto 70px;padding:0 16px}
+.auth-card{background:#fff;border:1px solid var(--border);border-radius:20px;box-shadow:var(--sh);overflow:hidden;animation:viewIn .4s cubic-bezier(.22,.9,.3,1) backwards}
+.auth-head{background:linear-gradient(120deg,#0b5226,#1a7a3c);color:#fff;padding:26px 26px 22px;text-align:center}
+.auth-head h2{font-size:21px;font-weight:900}
+.auth-head p{opacity:.88;font-size:13.5px;margin-top:6px}
+.auth-tabs{display:flex;border-bottom:1px solid var(--border)}
+.auth-tabs button{flex:1;padding:14px;font-weight:800;font-size:14.5px;color:var(--muted);border-bottom:2.5px solid transparent;transition:.2s}
+.auth-tabs button.on{color:var(--green);border-color:var(--green);background:var(--green-xl)}
+.auth-form{padding:22px 24px 26px}
+.auth-form h3{font-size:17px;margin-bottom:15px}
+.fld{margin-bottom:13px}
+.fld label{display:block;font-size:12.5px;font-weight:700;color:#444;margin-bottom:5px}
+.fld input,.fld textarea{width:100%;height:44px;border:1.5px solid var(--border);border-radius:10px;padding:0 13px;font-size:14.5px;outline:none;transition:border-color .18s,box-shadow .18s,background .18s;background:#fbfcfb;color:var(--text)}
+.fld textarea{height:74px;padding:10px 13px;resize:vertical}
+.fld input:focus,.fld textarea:focus{border-color:var(--green);box-shadow:0 0 0 3.5px rgba(26,122,60,.13);background:#fff}
+.btn-block{width:100%;height:48px;background:var(--green);color:#fff;font-weight:800;font-size:15.5px;border-radius:12px;transition:transform .18s,box-shadow .2s,background .2s;box-shadow:0 6px 16px rgba(26,122,60,.3)}
+.btn-block:hover{background:var(--green-d);transform:translateY(-2px)}
+.btn-block:active{transform:scale(.97)}
+.demo-box{margin-top:14px;background:var(--green-xl);border:1.5px dashed #a8d8bc;border-radius:12px;padding:12px 14px;font-size:13px;color:#33554a}
+.demo-box b{color:var(--green)}
+.demo-box button{margin-top:9px;width:100%;height:38px;border:1.5px solid var(--green);color:var(--green);font-weight:800;border-radius:9px;background:#fff;transition:.18s;font-size:13.5px}
+.demo-box button:hover{background:var(--green-l);transform:translateY(-1px)}
+.auth-alt{text-align:center;font-size:13.5px;color:var(--muted);margin-top:16px}
+.lnkbtn{color:var(--green);font-weight:800;font-size:inherit;background:none;border:0;padding:0;cursor:pointer;transition:.15s}
+.lnkbtn:hover{text-decoration:underline}
+.err{color:var(--red);font-size:12.5px;font-weight:700;margin-top:6px;min-height:16px}
+/* ===== CHECKOUT ===== */
+.co-layout{display:grid;grid-template-columns:1.35fr .95fr;gap:22px;align-items:start;margin-top:20px}
+@media(max-width:900px){.co-layout{grid-template-columns:1fr}}
+.co-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:20px 22px;box-shadow:0 4px 14px rgba(0,0,0,.04);animation:secIn .45s cubic-bezier(.22,.9,.3,1) backwards}
+.co-card h3{font-size:16px;font-weight:800;display:flex;align-items:center;gap:9px;margin-bottom:15px}
+.co-card h3 .n{width:26px;height:26px;border-radius:50%;background:var(--green);color:#fff;font-size:13.5px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:560px){.frow{grid-template-columns:1fr}}
+.opts{display:grid;gap:10px}
+.opt{display:flex;align-items:center;gap:12px;border:1.5px solid var(--border);border-radius:12px;padding:13px 15px;cursor:pointer;transition:border-color .18s,background .18s,box-shadow .18s;background:#fff;text-align:left;width:100%}
+.opt:hover{border-color:#b9dcc7}
+.opt.on{border-color:var(--green);background:var(--green-xl);box-shadow:0 0 0 3px rgba(26,122,60,.12)}
+.opt .radio{width:19px;height:19px;border-radius:50%;border:2px solid #c4c9c6;flex-shrink:0;position:relative;transition:.18s}
+.opt.on .radio{border-color:var(--green)}
+.opt.on .radio::after{content:'';position:absolute;inset:3.5px;border-radius:50%;background:var(--green)}
+.opt .ot{font-size:14.5px;font-weight:800;color:var(--text)}
+.opt .os{font-size:12.5px;color:var(--muted);margin-top:2px}
+.opt .op{margin-left:auto;font-weight:800;font-size:13.5px;color:var(--green);white-space:nowrap}
+.sum-row{display:flex;justify-content:space-between;font-size:14px;padding:7px 0;color:#444}
+.sum-row.total{border-top:1.5px dashed var(--border);margin-top:8px;padding-top:13px;font-size:17px;font-weight:900;color:#111}
+.sum-items{max-height:230px;overflow:auto;margin-bottom:10px;border-bottom:1px solid var(--border);padding-bottom:8px}
+.sum-item{display:flex;gap:10px;align-items:center;padding:7px 0;font-size:13.5px}
+.sum-item img{width:42px;height:42px;border-radius:9px;object-fit:cover;background:var(--peach);flex-shrink:0}
+.sum-item .sn{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}
+.sum-item .qi{margin-left:auto;font-weight:800;color:var(--muted);font-size:12.5px;white-space:nowrap}
+/* ===== LIVE TRACKING ===== */
+.live-card{background:#fff;border:1px solid var(--border);border-radius:18px;overflow:hidden;box-shadow:var(--sh);margin-top:18px;animation:viewIn .4s cubic-bezier(.22,.9,.3,1) backwards}
+.live-top{background:linear-gradient(120deg,#0b5226,#1a7a3c);color:#fff;padding:18px 22px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.live-top .loid{font-size:17px;font-weight:900}
+.live-top .lsub{font-size:13px;opacity:.85;width:100%;order:3}
+.live-badge{display:inline-flex;align-items:center;gap:7px;background:rgba(255,255,255,.16);border:1.5px solid rgba(255,255,255,.4);padding:6px 13px;border-radius:99px;font-size:12.5px;font-weight:800;letter-spacing:.4px}
+.live-badge i{width:9px;height:9px;border-radius:50%;background:#4ade80;animation:blink 1s infinite}
+@keyframes blink{0%,100%{opacity:1;box-shadow:0 0 0 0 rgba(74,222,128,.7)}50%{opacity:.55;box-shadow:0 0 0 6px rgba(74,222,128,0)}}
+.eta-chip{margin-left:auto;background:#ffd76e;color:#3a2c00;font-weight:900;padding:8px 15px;border-radius:10px;font-size:14px;white-space:nowrap}
+.route-map{position:relative;background:linear-gradient(180deg,#eefaf2,#e3f6ea);padding:24px 20px 16px;border-bottom:1px solid #e2efe7}
+.route-line{position:relative;height:96px;margin:4px 6px 0}
+.route-line .track{position:absolute;top:31px;left:4%;right:4%;height:5px;background:repeating-linear-gradient(90deg,#bfe3cd 0 14px,transparent 14px 26px);border-radius:4px}
+.route-line .fill{position:absolute;top:31px;left:4%;width:0;height:5px;background:linear-gradient(90deg,#1a7a3c,#37c26e);border-radius:4px;transition:width 1.4s cubic-bezier(.4,0,.2,1);box-shadow:0 0 8px rgba(55,194,110,.5)}
+.rm-node{position:absolute;top:8px;transform:translateX(-50%);text-align:center;font-size:11px;font-weight:800;color:#2c5b40;line-height:1.25;width:78px}
+.rm-node .ic{width:46px;height:46px;border-radius:50%;background:#fff;border:2.5px solid #9fd4b4;display:flex;align-items:center;justify-content:center;font-size:21px;margin:0 auto 5px;box-shadow:0 4px 10px rgba(11,82,38,.12);transition:transform .3s,border-color .3s,box-shadow .3s}
+.rm-node.done .ic{border-color:var(--green);background:#eafaf0}
+.rm-node.act .ic{border-color:var(--green);transform:scale(1.15);box-shadow:0 6px 18px rgba(26,122,60,.35);animation:pulse 1.6s infinite}
+.rm-truck{position:absolute;top:13px;transform:translateX(-50%);z-index:3;transition:left 1.4s cubic-bezier(.4,0,.2,1);left:4%}
+.rm-truck .bob{width:46px;height:46px;border-radius:50%;background:#fff;border:2.5px solid var(--green);display:flex;align-items:center;justify-content:center;font-size:22px;box-shadow:0 6px 16px rgba(11,82,38,.25);animation:bob 1.5s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+.live-ticker{display:flex;align-items:center;gap:9px;padding:12px 22px;background:#0d3d1f;color:#c9f2d8;font-size:13.5px;font-weight:600;min-height:42px}
+.live-ticker .dotg{width:8px;height:8px;border-radius:50%;background:#4ade80;animation:blink 1s infinite;flex-shrink:0}
+.live-ticker .tk{transition:opacity .3s}
+.del-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:18px 22px 6px}
+@media(max-width:640px){.del-grid{grid-template-columns:1fr}}
+.del{background:#f8faf9;border:1px solid var(--border);border-radius:13px;padding:13px 15px;font-size:13.5px}
+.del b{display:flex;align-items:center;gap:7px;font-size:13px;color:var(--green);margin-bottom:6px}
+.del .line{color:#444;margin-bottom:2px}
+.del .muted{color:var(--muted);font-size:12.5px}
+.callb{display:inline-flex;align-items:center;gap:6px;margin-top:8px;background:var(--green);color:#fff;font-weight:800;font-size:12.5px;padding:7px 13px;border-radius:9px;transition:.18s}
+.callb:hover{background:var(--green-d);transform:translateY(-1px)}
+.delivered-banner{margin:16px 22px 0;background:linear-gradient(120deg,#0b5226,#2f9e57);color:#fff;border-radius:14px;padding:16px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;animation:morphIn .5s cubic-bezier(.34,1.56,.64,1) backwards}
+.delivered-banner b{font-size:16.5px}
+.delivered-banner .rateb{margin-left:auto;background:#ffd76e;color:#3a2c00;font-weight:900;padding:9px 17px;border-radius:10px;transition:.18s}
+.delivered-banner .rateb:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(0,0,0,.2)}
+/* profile edit */
+.prof-card{background:#fff;border:1.5px solid var(--green);border-radius:16px;padding:20px 22px;margin-top:16px;animation:secIn .4s cubic-bezier(.22,.9,.3,1) backwards}
+.prof-card h3{font-size:16px;margin-bottom:14px;color:var(--green)}
+.prof-actions{display:flex;gap:10px;margin-top:6px}
+.prof-actions .btn-block{height:44px}
+.ghost-block{width:100%;height:44px;border:1.5px solid var(--border);border-radius:12px;font-weight:800;color:#555;background:#fff;transition:.18s;font-size:14.5px}
+.ghost-block:hover{border-color:#bbb;background:#f7f8f7}
+.acct-hero .hbtns{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
+.hbtn{padding:9px 18px;border-radius:10px;font-weight:800;font-size:13.5px;transition:transform .18s,background .2s;border:1.5px solid rgba(255,255,255,.5);color:#fff;background:rgba(255,255,255,.14);cursor:pointer}
+.hbtn:hover{background:rgba(255,255,255,.28);transform:translateY(-1px)}
+.hbtn.solid{background:#ffd76e;border-color:#ffd76e;color:#3a2c00}
+.hbtn.solid:hover{background:#ffe393}
+.guest-cta{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
 </style>
 </head>
 <body>
@@ -747,7 +849,7 @@ html{scroll-behavior:smooth}
       <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M14 8.5V6.8c0-.8.2-1.3 1.4-1.3H17V2.5h-2.6C11.4 2.5 10 4.2 10 6.5v2H8v3h2v9.5h4V11.5h2.7l.3-3H14z"/></svg></a>
       <a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12s0-3.3-.4-4.8c-.2-.9-.9-1.5-1.7-1.7C18.3 5 12 5 12 5s-6.3 0-7.9.5c-.8.2-1.5.8-1.7 1.7C2 8.7 2 12 2 12s0 3.3.4 4.8c.2.9.9 1.5 1.7 1.7C5.7 19 12 19 12 19s6.3 0 7.9-.5c.8-.2 1.5-.8 1.7-1.7.4-1.5.4-4.8.4-4.8zM10 15V9l5.2 3L10 15z"/></svg></a>
       <a href="https://wa.me/" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.2-1.4A10 10 0 1012 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.8-2.9-1.2-4.7-4.2-4.9-4.4-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.1.3.6 1.1 1.4 1.8 1 .9 1.8 1.1 2 1.2.3.1.4.1.6-.1l.8-1c.2-.2.4-.2.6-.1l1.9.9c.2.1.4.2.4.3.1.2.1.7-.1 1.3z"/></svg></a>
-      <a href="/cdn-cgi/l/email-protection#68000d0404072805110f1a0d0d061b1c071a0d460106" aria-label="Email"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 7l8.5 6 8.5-6"/></svg></a>
+      <a href="/cdn-cgi/l/email-protection#96fef3fafaf9d6fbeff1e4f3f3f8e5e2f9e4f3b8fff8" aria-label="Email"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 7l8.5 6 8.5-6"/></svg></a>
     </div>
     <div class="mid">Free shipping on orders above ₹499 · Code: GREEN10</div>
     <div class="right">
@@ -941,7 +1043,7 @@ html{scroll-behavior:smooth}
             <div class="info">
               <b>Free Delivery</b> On orders above ₹499 · select pincodes
               <br><br><b>Need help?</b>
-              <a href="/cdn-cgi/l/email-protection#f199949d9d9eb19c88968394949f82859e8394df989f" style="color:var(--green);font-weight:700"><span class="__cf_email__" data-cfemail="90f8f5fcfcffd0fde9f7e2f5f5fee3e4ffe2f5bef9fe">[email&#160;protected]</span></a>
+              <a href="/cdn-cgi/l/email-protection#5c34393030331c31253b2e3939322f28332e39723532" style="color:var(--green);font-weight:700"><span class="__cf_email__" data-cfemail="365e535a5a59765b4f51445353584542594453185f58">[email&#160;protected]</span></a>
             </div>
           </aside>
           <div class="prods">
@@ -979,14 +1081,15 @@ html{scroll-behavior:smooth}
   <!-- ACCOUNT -->
   <div class="view" id="view-account">
     <div class="cart-page">
-      <div class="acct-hero">
+      <div class="acct-hero" id="acctHero">
         <div class="av">G</div>
         <div>
           <h1>Green Gardener</h1>
-          <p><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="3f525a525d5a4d7f5246584d5a5a514c4b504d5a115651">[email&#160;protected]</a> · +91 98••• ••210</p>
+          <p><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="80ede5ede2e5f2c0edf9e7f2e5e5eef3f4eff2e5aee9ee">[email&#160;protected]</a> · +91 98••• ••210</p>
         </div>
         <div class="pts"><b id="acctPts">0</b><span>🌱 Green Points · worth <span id="acctPtsVal">₹0</span></span></div>
       </div>
+      <div class="prof-card hidden" id="profCard"></div>
       <div class="acct-grid">
         <div class="acct-card">
           <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5.5 8h13l-1 12.5h-11L5.5 8z"/><path d="M9 8V6.5a3 3 0 016 0V8"/></svg></div>
@@ -1010,17 +1113,107 @@ html{scroll-behavior:smooth}
         </div>
         <div class="acct-card">
           <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-4.5-7-10a7 7 0 0114 0c0 5.5-7 10-7 10z"/><circle cx="12" cy="11" r="2.5"/></svg></div>
-          <h3>Addresses</h3><p>Home · 122016, Ghaziabad — default</p>
-          <button class="go" type="button" data-toast="Address book coming soon!">Manage →</button>
+          <h3>Addresses</h3><p id="acctAddrLine">Home · 122016, Ghaziabad — default</p>
+          <button class="go" type="button" id="addrManage">Manage →</button>
         </div>
         <div class="acct-card">
           <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 14v-2a8 8 0 0116 0v2"/><rect x="3" y="13" width="4" height="7" rx="2"/><rect x="17" y="13" width="4" height="7" rx="2"/></svg></div>
-          <h3>Help &amp; Support</h3><p>9 AM–7 PM · <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="771f121b1b18371a0e10051212190403180512591e19">[email&#160;protected]</a></p>
-          <a class="go" href="/cdn-cgi/l/email-protection#442c2128282b04293d233621212a37302b36216a2d2a">Contact Us →</a>
+          <h3>Help &amp; Support</h3><p>9 AM–7 PM · <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="94fcf1f8f8fbd4f9edf3e6f1f1fae7e0fbe6f1bafdfa">[email&#160;protected]</a></p>
+          <a class="go" href="/cdn-cgi/l/email-protection#abc3cec7c7c4ebc6d2ccd9cecec5d8dfc4d9ce85c2c5">Contact Us →</a>
         </div>
       </div>
       <div class="sechead" style="margin-top:34px"><h2>Order Records</h2></div>
       <div class="orders-list" id="ordersList"></div>
+    </div>
+  </div>
+
+  <!-- LOGIN / REGISTER -->
+  <div class="view" id="view-login">
+    <div class="auth-wrap">
+      <div class="auth-card">
+        <div class="auth-head">
+          <h2>Welcome to mygreenstore 🌱</h2>
+          <p>Sign in or create an account — it takes 30 seconds.</p>
+        </div>
+        <div class="auth-tabs">
+          <button type="button" id="tabSign" class="on">Sign In</button>
+          <button type="button" id="tabReg">Create Account</button>
+        </div>
+        <form class="auth-form" id="loginForm">
+          <h3>Sign in to your garden</h3>
+          <div class="fld"><label>Email</label><input type="email" id="lgEmail" placeholder="you@example.com" autocomplete="email"></div>
+          <div class="fld"><label>Password</label><input type="password" id="lgPass" placeholder="••••••••" autocomplete="current-password"></div>
+          <div class="err" id="lgErr"></div>
+          <button class="btn-block" type="submit">Sign In →</button>
+          <div class="demo-box">
+            <b>🎬 Demo account</b><br>
+            <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="c2a6a7afad82afbba5b0a7a7acb1b6adb0a7ecabac">[email&#160;protected]</a> · demo123
+            <button type="button" id="demoFill">Fill demo credentials</button>
+          </div>
+          <div class="auth-alt">New here? <button type="button" class="lnkbtn" id="goReg">Create an account</button></div>
+        </form>
+        <form class="auth-form hidden" id="regForm">
+          <h3>Create your account</h3>
+          <div class="fld"><label>Full name</label><input type="text" id="rgName" placeholder="Aarav Sharma"></div>
+          <div class="frow">
+            <div class="fld"><label>Email</label><input type="email" id="rgEmail" placeholder="you@example.com"></div>
+            <div class="fld"><label>Phone</label><input type="tel" id="rgPhone" placeholder="+91 98765 43210"></div>
+          </div>
+          <div class="fld"><label>Password</label><input type="password" id="rgPass" placeholder="Minimum 4 characters"></div>
+          <div class="fld"><label>City</label><input type="text" id="rgCity" placeholder="Ghaziabad"></div>
+          <div class="err" id="rgErr"></div>
+          <button class="btn-block" type="submit">Create Account 🌱</button>
+          <div class="auth-alt">Already have an account? <button type="button" class="lnkbtn" id="goSign">Sign in</button></div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- CHECKOUT -->
+  <div class="view" id="view-checkout">
+    <div class="cart-page">
+      <h1>Secure Checkout</h1>
+      <div class="sub" id="coSub">Almost there — where should we deliver your green haul?</div>
+      <div class="co-layout">
+        <div>
+          <div class="co-card">
+            <h3><span class="n">1</span> Delivery Address</h3>
+            <div class="frow">
+              <div class="fld"><label>Full name</label><input id="coName" placeholder="Receiver name"></div>
+              <div class="fld"><label>Phone</label><input id="coPhone" placeholder="+91 98765 43210"></div>
+            </div>
+            <div class="frow">
+              <div class="fld"><label>Pincode</label><input id="coPin" placeholder="201001" maxlength="6"></div>
+              <div class="fld"><label>City</label><input id="coCity" placeholder="Ghaziabad"></div>
+            </div>
+            <div class="fld"><label>Full address (house, street, landmark)</label><textarea id="coLine" placeholder="B-42, Shastri Nagar, Near Ram Mandir"></textarea></div>
+            <div class="err" id="coErr"></div>
+          </div>
+          <div class="co-card" style="margin-top:16px">
+            <h3><span class="n">2</span> Delivery Slot</h3>
+            <div class="opts" id="coSlots">
+              <button type="button" class="opt on" data-slot="Today · 6–9 PM"><span class="radio"></span><span><span class="ot">Today · 6–9 PM</span><span class="os" style="display:block">Express — order before 5 PM</span></span><span class="op">Fastest</span></button>
+              <button type="button" class="opt" data-slot="Tomorrow · 9 AM–1 PM"><span class="radio"></span><span><span class="ot">Tomorrow · 9 AM–1 PM</span><span class="os" style="display:block">Morning slot</span></span><span class="op">Free</span></button>
+              <button type="button" class="opt" data-slot="Tomorrow · 4–8 PM"><span class="radio"></span><span><span class="ot">Tomorrow · 4–8 PM</span><span class="os" style="display:block">Evening slot</span></span><span class="op">Free</span></button>
+            </div>
+          </div>
+          <div class="co-card" style="margin-top:16px">
+            <h3><span class="n">3</span> Payment <span style="font-size:12px;color:var(--muted);font-weight:600">(demo — no real charge)</span></h3>
+            <div class="opts" id="coPays">
+              <button type="button" class="opt on" data-pay="UPI"><span class="radio"></span><span><span class="ot">UPI</span><span class="os" style="display:block">GPay · PhonePe · Paytm</span></span></button>
+              <button type="button" class="opt" data-pay="Card"><span class="radio"></span><span><span class="ot">Credit / Debit Card</span><span class="os" style="display:block">Visa · Mastercard · RuPay</span></span></button>
+              <button type="button" class="opt" data-pay="COD"><span class="radio"></span><span><span class="ot">Cash on Delivery</span><span class="os" style="display:block">Pay when it arrives</span></span><span class="op">+₹0</span></button>
+            </div>
+          </div>
+        </div>
+        <div class="co-card" id="coSummary">
+          <h3><span class="n">4</span> Order Summary</h3>
+          <div class="sum-items" id="coItems"></div>
+          <div id="coTotals"></div>
+          <button class="btn-block" type="button" id="placeOrderBtn" style="margin-top:14px">Place Order 🌱</button>
+          <p style="font-size:12.5px;color:var(--muted);text-align:center;margin-top:11px">Demo checkout · secure · no real payment is processed</p>
+        </div>
+      </div>
     </div>
   </div>
 
@@ -1061,7 +1254,7 @@ html{scroll-behavior:smooth}
           <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M14 8.5V6.8c0-.8.2-1.3 1.4-1.3H17V2.5h-2.6C11.4 2.5 10 4.2 10 6.5v2H8v3h2v9.5h4V11.5h2.7l.3-3H14z"/></svg></a>
           <a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12s0-3.3-.4-4.8c-.2-.9-.9-1.5-1.7-1.7C18.3 5 12 5 12 5s-6.3 0-7.9.5c-.8.2-1.5.8-1.7 1.7C2 8.7 2 12 2 12s0 3.3.4 4.8c.2.9.9 1.5 1.7 1.7C5.7 19 12 19 12 19s6.3 0 7.9-.5c.8-.2 1.5-.8 1.7-1.7.4-1.5.4-4.8.4-4.8zM10 15V9l5.2 3L10 15z"/></svg></a>
           <a href="https://wa.me/" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.2-1.4A10 10 0 1012 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.8-2.9-1.2-4.7-4.2-4.9-4.4-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.1.3.6 1.1 1.4 1.8 1 .9 1.8 1.1 2 1.2.3.1.4.1.6-.1l.8-1c.2-.2.4-.2.6-.1l1.9.9c.2.1.4.2.4.3.1.2.1.7-.1 1.3z"/></svg></a>
-          <a href="/cdn-cgi/l/email-protection#97fff2fbfbf8d7faeef0e5f2f2f9e4e3f8e5f2b9fef9" aria-label="Email"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 7l8.5 6 8.5-6"/></svg></a>
+          <a href="/cdn-cgi/l/email-protection#7f171a1313103f1206180d1a1a110c0b100d1a511611" aria-label="Email"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 7l8.5 6 8.5-6"/></svg></a>
         </div>
       </div>
       <div><h4>Shop</h4><ul id="fShop"></ul></div>
@@ -1080,12 +1273,12 @@ html{scroll-behavior:smooth}
         <li><button type="button" data-toast="Blog coming soon!">Blog</button></li>
         <li><button type="button" data-toast="Gardening services in select cities">Gardening Services</button></li>
         <li><button type="button" data-toast="Bulk orders: hello@mygreenstore.in">Bulk Orders</button></li>
-        <li><a href="/cdn-cgi/l/email-protection#b2dad7dededdf2dfcbd5c0d7d7dcc1c6ddc0d79cdbdc">Contact Us</a></li>
+        <li><a href="/cdn-cgi/l/email-protection#026a676e6e6d426f7b657067676c71766d70672c6b6c">Contact Us</a></li>
       </ul></div>
     </div>
     <div class="fbot">
       <span>© 2026 mygreenstore. All rights reserved.</span>
-      <span>Organic &amp; chemical-free · Support 9 AM–7 PM · <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="7d15181111123d10041a0f1818130e09120f18531413">[email&#160;protected]</a></span>
+      <span>Organic &amp; chemical-free · Support 9 AM–7 PM · <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="adc5c8c1c1c2edc0d4cadfc8c8c3ded9c2dfc883c4c3">[email&#160;protected]</a></span>
     </div>
   </div>
 </footer>
@@ -1150,6 +1343,7 @@ html{scroll-behavior:smooth}
   <div class="mbtns">
     <button type="button" class="m-ghost" id="okClose">Close</button>
     <button type="button" class="m-primary" id="okHome">Continue Shopping</button>
+    <button type="button" class="m-primary" id="okTrack" style="background:#0d3d1f">Track Order →</button>
   </div>
 </div>
 <div id="toast"></div>
@@ -1309,7 +1503,9 @@ var state = {
   promo:null,
   points: load('mgs_points', 50),
   orders: load('mgs_orders', []),
-  usePoints:false
+  usePoints:false,
+  user: load('mgs_session', null),
+  loginThen:null, coSlot:'Today · 6–9 PM', coPay:'UPI'
 };
 var COUPONS = {
   'GREEN10': {type:'pct', val:10, min:0, label:'10% off'},
@@ -1822,6 +2018,16 @@ function setMobileHeader(mode,title){
       '<div class="ptitle">Cart</div>'+
       '<div class="mact"><button type="button" data-go="#/c/all" aria-label="Shop"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button></div>'+
     '</div><div style="height:12px"></div>';
+  } else if(mode==='login'){
+    el.innerHTML='<div class="row1">'+
+      '<button class="backb" type="button" data-go="#/account" aria-label="Back"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>'+
+      '<div class="ptitle">Sign In</div><div style="width:38px"></div>'+
+    '</div><div style="height:12px"></div>';
+  } else if(mode==='checkout'){
+    el.innerHTML='<div class="row1">'+
+      '<button class="backb" type="button" data-go="#/cart" aria-label="Back"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>'+
+      '<div class="ptitle">Checkout</div><div style="width:38px"></div>'+
+    '</div><div style="height:12px"></div>';
   }
   bindMSearch();
 }
@@ -1839,9 +2045,10 @@ function bindMSearch(){
 
 function showView(name){
   state.view=name;
+  if(name!=='track'){ clearInterval(window.__autoT); clearInterval(window.__tickT); clearInterval(window.__etaT); }
   $$('.view').forEach(function(v){ v.classList.toggle('on', v.id==='view-'+name); });
   /* bnav active */
-  var map={home:'home',cat:'cat',pdp:'cat',cart:'cart',account:'home',track:'home'};
+  var map={home:'home',cat:'cat',pdp:'cat',cart:'cart',account:'home',track:'home',login:'home',checkout:'cart'};
   $$('#bnav button').forEach(function(b){
     b.classList.toggle('active', b.getAttribute('data-bn')===(map[name]||'home'));
   });
@@ -1850,15 +2057,39 @@ function showView(name){
 }
 
 function renderAccount(){
+  var hero=$('#acctHero');
+  var u=state.user;
+  if(hero){
+    if(u){
+      var ini=((u.name||'G').trim().charAt(0)||'G').toUpperCase();
+      hero.innerHTML='<div class="av">'+esc(ini)+'</div>'+
+        '<div><h1>'+esc(u.name)+'</h1><p>'+esc(u.email)+(u.phone?' · '+esc(u.phone):'')+'</p>'+
+        '<div class="hbtns"><button class="hbtn solid" type="button" id="editProfBtn">Edit Profile</button>'+
+        '<button class="hbtn" type="button" id="logoutBtn">Log Out</button></div></div>'+
+        '<div class="pts"><b id="acctPts">'+state.points+'</b><span>🌱 Green Points · worth <span id="acctPtsVal">'+inr(state.points)+'</span></span></div>';
+    } else {
+      hero.innerHTML='<div class="av">👤</div>'+
+        '<div><h1>Welcome, Guest</h1><p>Sign in to track orders, save addresses &amp; earn Green Points on every order.</p>'+
+        '<div class="guest-cta"><button class="hbtn solid" type="button" data-go="#/login">Sign In / Register</button>'+
+        '<button class="hbtn" type="button" id="demoQuick">Try Demo Account</button></div></div>'+
+        '<div class="pts"><b id="acctPts">'+state.points+'</b><span>🌱 Green Points · worth <span id="acctPtsVal">'+inr(state.points)+'</span></span></div>';
+    }
+  }
   var ap=$('#acctPts'); if(ap) ap.textContent=state.points;
   var apv=$('#acctPtsVal'); if(apv) apv.textContent=inr(state.points);
   var cl=$('#acctCartLine');
   if(cl){ var n=cartCount(); cl.textContent=n?(n+' item'+(n===1?'':'s')+' · '+inr(cartTotal())):'No items waiting'; }
   var wl=$('#acctWishLine');
   if(wl) wl.textContent=state.wish.length+' saved item'+(state.wish.length===1?'':'s');
+  var al=$('#acctAddrLine');
+  if(al){ al.textContent=(u&&u.addr&&u.addr.line)?(u.addr.line.split(',')[0]+' · '+(u.addr.pin||'—')+', '+(u.addr.city||'')+' — default'):'No saved address — add it via Edit Profile'; }
   var stages=['Order Placed','Packed','Shipped','Out for Delivery','Delivered'];
   var list=$('#ordersList');
   if(!list) return;
+  if(!u){
+    list.innerHTML='<div class="empty-cart" style="padding:40px 10px"><div class="big">🔐</div><h2>Sign in to view your orders</h2><p>Order history, live tracking &amp; Green Points live in your account.</p><button class="btn-add" style="display:inline-flex" type="button" data-go="#/login">Sign In / Register</button></div>';
+    return;
+  }
   if(!state.orders.length){
     list.innerHTML='<div class="empty-cart" style="padding:40px 10px"><div class="big">📦</div><h2>No orders yet</h2><p>Your order records will appear here.</p><button class="btn-add" style="display:inline-flex" type="button" data-go="#/c/all">Start Shopping</button></div>';
     return;
@@ -1870,7 +2101,7 @@ function renderAccount(){
     var d=new Date(o.date);
     var ds=d.toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'});
     return '<div class="order-row">'+
-      '<div><div class="oid">'+esc(o.id)+'</div><div class="odate">'+ds+' · '+o.items.length+' item'+(o.items.length===1?'':'s')+' · '+inr(o.total)+' · +'+o.pts+' pts</div></div>'+
+      '<div><div class="oid">'+esc(o.id)+'</div><div class="odate">'+ds+' · '+o.items.length+' item'+(o.items.length===1?'':'s')+' · '+inr(o.total)+' · +'+o.pts+' pts'+(o.slot?'<br>🗓 '+esc(o.slot):'')+'</div></div>'+
       '<div class="ostatus">'+pill+
         '<button class="btn-mini" type="button" data-track="'+esc(o.id)+'">Track</button>'+
       '</div>'+
@@ -1878,14 +2109,268 @@ function renderAccount(){
   }).join('');
 }
 
+/* =========================================================
+   AUTH: demo user, login, register, profile
+========================================================= */
+var DEMO_EMAIL='demo@mygreenstore.in', DEMO_PASS='demo123';
+function loadUsers(){ return load('mgs_users', []); }
+function saveUsers(u){ save('mgs_users', u); }
+function findUser(email){
+  var u=loadUsers(); email=(email||'').toLowerCase();
+  for(var i=0;i<u.length;i++){ if((u[i].email||'').toLowerCase()===email) return u[i]; }
+  return null;
+}
+function seedDemoUser(){
+  if(findUser(DEMO_EMAIL)) return;
+  var u=loadUsers();
+  u.push({name:'Aarav Sharma', email:DEMO_EMAIL, phone:'+91 98765 43210', pass:DEMO_PASS,
+    addr:{pin:'201001', city:'Ghaziabad', line:'B-42, Shastri Nagar, Near Ram Mandir'}});
+  saveUsers(u);
+}
+function showAuthTab(which){
+  var s=$('#tabSign'), r=$('#tabReg'), lf=$('#loginForm'), rf=$('#regForm');
+  if(!s) return;
+  s.classList.toggle('on', which==='sign'); r.classList.toggle('on', which==='reg');
+  lf.classList.toggle('hidden', which!=='sign'); rf.classList.toggle('hidden', which!=='reg');
+}
+function renderLogin(){
+  showAuthTab('sign');
+  var e1=$('#lgErr'); if(e1) e1.textContent='';
+  var e2=$('#rgErr'); if(e2) e2.textContent='';
+  if(state.pendingDemo){
+    state.pendingDemo=false;
+    showAuthTab('sign');
+    $('#lgEmail').value=DEMO_EMAIL; $('#lgPass').value=DEMO_PASS;
+    toast('Demo credentials filled — hit Sign In ▶');
+  }
+}
+function doLogin(){
+  var em=($('#lgEmail').value||'').trim().toLowerCase();
+  var pw=$('#lgPass').value||'';
+  var err=$('#lgErr'); err.textContent='';
+  if(!em||!pw){ err.textContent='Enter email and password.'; return; }
+  var u=findUser(em);
+  if(!u||u.pass!==pw){ err.textContent='Wrong email or password. Try the demo account below!'; return; }
+  state.user=u; save('mgs_session', u);
+  toast('Welcome back, '+(u.name||'').split(' ')[0]+'! 🌱');
+  var go=state.loginThen||'#/account'; state.loginThen=null; location.hash=go;
+}
+function doRegister(){
+  var n=($('#rgName').value||'').trim(), em=($('#rgEmail').value||'').trim().toLowerCase(),
+      ph=($('#rgPhone').value||'').trim(), pw=$('#rgPass').value||'', ct=($('#rgCity').value||'').trim();
+  var err=$('#rgErr'); err.textContent='';
+  if(n.length<2){ err.textContent='Please enter your full name.'; return; }
+  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){ err.textContent='Enter a valid email address.'; return; }
+  if(pw.length<4){ err.textContent='Password must be at least 4 characters.'; return; }
+  if(findUser(em)){ err.textContent='An account with this email already exists — sign in instead.'; return; }
+  var u={name:n, email:em, phone:ph||'', pass:pw, addr:ct?{pin:'', city:ct, line:''}:null};
+  var us=loadUsers(); us.push(u); saveUsers(us);
+  state.user=u; save('mgs_session', u);
+  toast('Account created — welcome to mygreenstore! 🌱');
+  var go=state.loginThen||'#/account'; state.loginThen=null; location.hash=go;
+}
+function logout(){
+  state.user=null; save('mgs_session', null);
+  toast('Logged out — see you soon! 🌱');
+  renderAccount();
+}
+function openProfile(){
+  var c=$('#profCard'); if(!c) return;
+  var u=state.user; if(!u){ location.hash='#/login'; return; }
+  var a=u.addr||{};
+  c.innerHTML='<h3>✏️ Edit Profile</h3><form id="profForm">'+
+    '<div class="frow"><div class="fld"><label>Full name</label><input id="profName" value="'+esc(u.name||'')+'"></div>'+
+    '<div class="fld"><label>Phone</label><input id="profPhone" value="'+esc(u.phone||'')+'"></div></div>'+
+    '<div class="frow"><div class="fld"><label>Pincode</label><input id="profPin" value="'+esc(a.pin||'')+'" maxlength="6"></div>'+
+    '<div class="fld"><label>City</label><input id="profCity" value="'+esc(a.city||'')+'"></div></div>'+
+    '<div class="fld"><label>Default delivery address</label><textarea id="profLine">'+esc(a.line||'')+'</textarea></div>'+
+    '<div class="err" id="profErr"></div>'+
+    '<div class="prof-actions"><button class="btn-block" type="submit">Save Profile</button>'+
+    '<button class="ghost-block" type="button" id="profCancel" style="max-width:130px">Cancel</button></div></form>';
+  c.classList.remove('hidden');
+  c.scrollIntoView({behavior:'smooth', block:'center'});
+}
+function saveProfile(){
+  var n=($('#profName').value||'').trim(), ph=($('#profPhone').value||'').trim(),
+      pin=($('#profPin').value||'').trim(), ct=($('#profCity').value||'').trim(), ln=($('#profLine').value||'').trim();
+  var err=$('#profErr'); err.textContent='';
+  if(n.length<2){ err.textContent='Name is required.'; return; }
+  if(pin && !/^\d{6}$/.test(pin)){ err.textContent='Pincode must be 6 digits.'; return; }
+  var u=state.user;
+  u.name=n; u.phone=ph; u.addr={pin:pin, city:ct, line:ln};
+  var us=loadUsers();
+  for(var i=0;i<us.length;i++){ if((us[i].email||'').toLowerCase()===(u.email||'').toLowerCase()){ us[i]=u; break; } }
+  saveUsers(us); save('mgs_session', u);
+  toast('Profile saved ✓');
+  $('#profCard').classList.add('hidden');
+  renderAccount();
+}
+
+/* =========================================================
+   CHECKOUT: address + slot + payment -> order
+========================================================= */
+var PARTNERS=[
+  {name:'Ramesh Kumar', phone:'+91 98100 55667', veh:'DL3C · AMZ 4521'},
+  {name:'Suresh Pal', phone:'+91 99711 20344', veh:'UP14 · HT 9087'},
+  {name:'Imran Sheikh', phone:'+91 98991 77220', veh:'DL3C · EV 2210'}
+];
+function renderCheckout(){
+  if(!state.user){ state.loginThen='#/checkout'; location.hash='#/login'; return; }
+  if(!cartCount()){ location.hash='#/cart'; return; }
+  var u=state.user, a=u.addr||{};
+  $('#coName').value=u.name||'';
+  $('#coPhone').value=u.phone||'';
+  $('#coPin').value=a.pin||''; $('#coCity').value=a.city||''; $('#coLine').value=a.line||'';
+  $('#coErr').textContent='';
+  var ids=Object.keys(state.cart);
+  $('#coSub').textContent=ids.length+' item'+(ids.length===1?'':'s')+' · choose address, delivery slot & payment';
+  $('#coItems').innerHTML=ids.map(function(k){
+    var p=byId(k); if(!p) return '';
+    return '<div class="sum-item"><img src="'+p.img+'" alt=""><span class="sn">'+esc(p.n)+'</span><span class="qi">×'+state.cart[k]+' · '+inr(p.pr*state.cart[k])+'</span></div>';
+  }).join('');
+  var sub=cartTotal(), disc=promoDisc(sub)+pointsDisc(sub), ship=sub>=499?0:49, tot=Math.max(0,sub-disc+ship);
+  var rows='<div class="sum-row"><span>Subtotal</span><span>'+inr(sub)+'</span></div>';
+  if(disc>0) rows+='<div class="sum-row" style="color:var(--green)"><span>Discount'+(state.promo?' ('+esc(state.promo)+')':'')+'</span><span>−'+inr(disc)+'</span></div>';
+  rows+='<div class="sum-row"><span>Delivery '+(ship===0?'<b style="color:var(--green)">Free ✓</b>':'')+'</span><span>'+(ship===0?'₹0':inr(ship))+'</span></div>';
+  rows+='<div class="sum-row total"><span>Total</span><span>'+inr(tot)+'</span></div>';
+  $('#coTotals').innerHTML=rows;
+}
+function placeOrderFromForm(){
+  var nm=($('#coName').value||'').trim(), ph=($('#coPhone').value||'').trim(),
+      pin=($('#coPin').value||'').trim(), ct=($('#coCity').value||'').trim(), ln=($('#coLine').value||'').trim();
+  var err=$('#coErr'); err.textContent='';
+  if(nm.length<2){ err.textContent='Please enter the receiver name.'; $('#coName').focus(); return; }
+  if(!/\d{10}/.test(ph.replace(/\D/g,''))){ err.textContent='Enter a valid 10-digit phone number.'; $('#coPhone').focus(); return; }
+  if(!/^\d{6}$/.test(pin)){ err.textContent='Pincode must be 6 digits.'; $('#coPin').focus(); return; }
+  if(ct.length<2){ err.textContent='Please enter your city.'; $('#coCity').focus(); return; }
+  if(ln.length<6){ err.textContent='Please enter the full address (house, street, landmark).' ; $('#coLine').focus(); return; }
+  if(!cartCount()){ toast('Your cart is empty'); location.hash='#/cart'; return; }
+  var oid='#MGS-'+String(Math.floor(100000+Math.random()*900000));
+  var oSub=cartTotal(), oDisc=promoDisc(oSub)+pointsDisc(oSub);
+  var oShip=oSub>=499?0:49, oTot=Math.max(0,oSub-oDisc+oShip);
+  var oPts=Math.max(5,Math.floor(oTot/10));
+  var oItems=[];
+  for(var ok in state.cart){
+    var op=byId(ok);
+    if(op) oItems.push({n:op.n, q:state.cart[ok], p:op.pr, img:op.img, id:op.id});
+  }
+  var now=Date.now();
+  var express=(state.coSlot||'').indexOf('Today')===0;
+  var pr=PARTNERS[Math.floor(Math.random()*PARTNERS.length)];
+  var ord={id:oid, date:new Date(now).toISOString(), total:oTot, pts:oPts, items:oItems, stage:0,
+    addr:{name:nm, phone:ph, pin:pin, city:ct, line:ln},
+    slot:state.coSlot||'Tomorrow · 9 AM–1 PM', pay:state.coPay||'UPI',
+    partner:{name:pr.name, phone:pr.phone, veh:pr.veh},
+    events:[{s:0, t:now}],
+    eta:new Date(now+(express?7:30)*3600000).toISOString()};
+  state.orders.unshift(ord);
+  if(state.orders.length>20) state.orders.length=20;
+  state.points+=oPts;
+  save('mgs_orders', state.orders);
+  save('mgs_points', state.points);
+  /* save address into profile for next time */
+  var u=state.user;
+  if(u){
+    u.name=nm; u.phone=ph; u.addr={pin:pin, city:ct, line:ln};
+    var us=loadUsers();
+    for(var i=0;i<us.length;i++){ if((us[i].email||'').toLowerCase()===(u.email||'').toLowerCase()){ us[i]=u; break; } }
+    saveUsers(us); save('mgs_session', u);
+  }
+  state.trackId=oid;
+  $('#okOid').textContent=oid;
+  $('#okTitle').textContent='Order Placed! 🎉';
+  $('#okMsg').innerHTML='Total '+inr(oTot)+' · '+esc(ord.slot)+' · you earned <b style="color:var(--green)">+'+oPts+' Green Points</b> 🌱';
+  $('#overlay').classList.add('on'); $('#okModal').classList.add('on');
+  state.cart={}; state.promo=null; state.usePoints=false; syncCart();
+}
+function seedDemoOrder(){
+  if(state.orders.length) return;
+  var a=byId(Object.keys(P||{})[0]||''), b=null;
+  for(var i=0;i<P.length;i++){ if(!a) a=P[i]; else if(!b){ b=P[i]; break; } }
+  if(!a) return;
+  var t0=Date.now()-26*3600000;
+  state.orders.push({
+    id:'#MGS-482916', date:new Date(t0).toISOString(), total:1246, pts:124, stage:2,
+    items:[{n:a.n, q:1, p:a.pr, img:a.img, id:a.id}].concat(b?[{n:b.n, q:2, p:b.pr, img:b.img, id:b.id}]:[]),
+    addr:{name:'Aarav Sharma', phone:'+91 98765 43210', pin:'201001', city:'Ghaziabad', line:'B-42, Shastri Nagar, Near Ram Mandir'},
+    slot:'Tomorrow · 9 AM–1 PM', pay:'UPI',
+    partner:{name:'Ramesh Kumar', phone:'+91 98100 55667', veh:'DL3C · AMZ 4521'},
+    events:[{s:0, t:t0}, {s:1, t:t0+7*3600000}, {s:2, t:t0+18*3600000}],
+    eta:new Date(Date.now()+16*3600000).toISOString()
+  });
+  save('mgs_orders', state.orders);
+}
+
+/* =========================================================
+   LIVE TRACKING
+========================================================= */
+var STAGES=[
+  {t:'Order Placed', s:'We received your order'},
+  {t:'Packed', s:'Packed with care in our warehouse'},
+  {t:'Shipped', s:'Handed to delivery partner'},
+  {t:'Out for Delivery', s:'Almost at your door'},
+  {t:'Delivered', s:'Enjoy your green haul! 🌱'}
+];
+var TICKS=[
+  ['🏭','Order confirmed at our Ghaziabad soil shed · packed within 3 hrs'],
+  ['🧾','Payment confirmed · invoice emailed to you'],
+  ['🌿','Eco-friendly packaging — 100% recyclable, zero plastic'],
+  ['📍','GPS lock: van at Raj Nagar Extension · 8 km from your address'],
+  ['⭐','Rate your experience & earn 20 bonus Green Points']
+];
+var TICKS2=[
+  ['✅','Quality check passed — soil & inputs verified'],
+  ['📦','Sealed & labelled — handling your plants with care'],
+  ['🚚','Left the hub — tracking live via GPS on the delivery van'],
+  ['📞','Delivery partner will call before arriving'],
+  ['🎉','Delivered! Hope you love your green haul 🌱']
+];
+function ordEv(o){
+  if(!o.events){
+    o.events=[];
+    var t=new Date(o.date).getTime();
+    for(var i=0;i<=(o.stage||0);i++) o.events.push({s:i, t:t+i*6*3600000});
+  }
+  return o.events;
+}
+function evTime(o, i){
+  var ev=ordEv(o);
+  for(var k=0;k<ev.length;k++){ if(ev[k].s===i) return ev[k].t; }
+  return new Date(o.date).getTime()+i*6*3600000;
+}
+function fmtTime(ts){ return new Date(ts).toLocaleString('en-IN',{day:'numeric', month:'short', hour:'2-digit', minute:'2-digit'}); }
+function ordEta(o){
+  if(o.eta) return new Date(o.eta).getTime();
+  return new Date(o.date).getTime()+30*3600000;
+}
+function etaText(o){
+  if((o.stage||0)>=4) return 'Delivered ✓';
+  var ms=ordEta(o)-Date.now();
+  if(ms<=0) return 'Arriving any moment';
+  var h=Math.floor(ms/3600000), m=Math.floor(ms%3600000/60000), s=Math.floor(ms%60000/1000);
+  if(h>0) return 'Arrives in '+h+'h '+m+'m';
+  if(m>0) return 'Arrives in '+m+'m '+s+'s';
+  return 'Arrives in '+s+'s';
+}
+function advanceStage(o){
+  if(!o || (o.stage||0)>=4) return false;
+  o.stage=(o.stage||0)+1;
+  var ev=ordEv(o); ev.push({s:o.stage, t:Date.now()});
+  if(o.stage>=4) o.deliveredAt=Date.now();
+  save('mgs_orders', state.orders);
+  toast('Live update — '+STAGES[o.stage].t+' ✓');
+  return true;
+}
 function renderTrack(prefill){
+  clearInterval(window.__autoT); clearInterval(window.__tickT); clearInterval(window.__etaT);
   var inp=$('#trackIn');
   if(inp && prefill) inp.value=prefill;
   var res=$('#trackResult');
   if(!res) return;
   var id=(prefill||(inp&&inp.value)||'').trim().toUpperCase();
   if(!id){
-    res.innerHTML='<div style="text-align:center;padding:26px 10px;color:var(--muted)"><div style="font-size:42px;margin-bottom:10px">🔎</div>Enter an order ID above to see its journey.</div>';
+    var latest=state.orders.length?'<div style="margin-top:14px"><button class="btn-mini" type="button" id="trackLatest">⏱ Track my latest order · '+esc(state.orders[0].id)+'</button></div>':'';
+    res.innerHTML='<div style="text-align:center;padding:26px 10px;color:var(--muted)"><div style="font-size:42px;margin-bottom:10px">🔎</div>Enter an order ID above to see its live journey.'+latest+'</div>';
     return;
   }
   var ord=null;
@@ -1896,43 +2381,93 @@ function renderTrack(prefill){
     res.innerHTML='<div style="text-align:center;padding:26px 10px;color:var(--muted)"><div style="font-size:42px;margin-bottom:10px">🤔</div><b style="display:block;color:#333;margin-bottom:6px">Order not found</b>Check the ID in your Account → Order Records.</div>';
     return;
   }
-  var stages=[
-    {t:'Order Placed',s:'We received your order',ic:'✓'},
-    {t:'Packed',s:'Packed with care in our warehouse',ic:'✓'},
-    {t:'Shipped',s:'Handed to delivery partner',ic:'✓'},
-    {t:'Out for Delivery',s:'Almost at your door',ic:'✓'},
-    {t:'Delivered',s:'Enjoy your green haul! 🌱',ic:'✓'}
-  ];
   var cur=ord.stage||0;
   var d=new Date(ord.date);
-  var ds=d.toLocaleString('en-IN',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});
-  var html='<div style="background:var(--green-xl);border:1.5px solid #d8efe1;border-radius:14px;padding:16px 18px;margin-bottom:22px;display:flex;gap:16px;flex-wrap:wrap;align-items:center">'+
-    '<div><b style="font-size:16px">'+esc(ord.id)+'</b><div style="font-size:13.5px;color:var(--muted)">Placed '+ds+' · '+inr(ord.total)+'</div></div>'+
-    '<div style="margin-left:auto;font-weight:800;color:var(--green)">'+stages[cur].t+'</div></div>';
-  html+='<div class="timeline">'+stages.map(function(st,i){
+  var ds=d.toLocaleString('en-IN',{day:'numeric', month:'short', hour:'2-digit', minute:'2-digit'});
+  var POS=[6,30,54,77,94];
+  var ICONS=['🏭','📦','🚚','🛵','🏠'];
+  var SHORT=['Placed','Packed','Shipped','On the way','Delivered'];
+  var live=cur<4;
+  var ad=ord.addr||{};
+  var html='<div class="live-card">'+
+    '<div class="live-top">'+
+      '<span class="loid">'+esc(ord.id)+'</span>'+
+      (live
+        ?'<span class="live-badge"><i></i> LIVE TRACKING</span>'
+        :'<span class="live-badge" style="background:rgba(255,215,114,.28);border-color:rgba(255,215,114,.75);color:#ffe9ad">✅ DELIVERED</span>')+
+      '<div class="eta-chip" id="etaLeft">'+etaText(ord)+'</div>'+
+      '<div class="lsub">Placed '+ds+' · '+inr(ord.total)+' · '+ord.items.length+' item'+(ord.items.length===1?'':'s')+' · 🗓 '+esc(ord.slot||'Standard')+' · 💳 '+esc(ord.pay||'UPI')+'</div>'+
+    '</div>'+
+    '<div class="route-map"><div class="route-line">'+
+      '<div class="track"></div><div class="fill" id="rtFill"></div>'+
+      POS.map(function(x,i){
+        var cls=i<cur?'done':(i===cur?'done act':'');
+        return '<div class="rm-node '+cls+'" style="left:'+x+'%"><div class="ic">'+ICONS[i]+'</div>'+SHORT[i]+'</div>';
+      }).join('')+
+      '<div class="rm-truck" id="rtTruck"><div class="bob">🚚</div></div>'+
+    '</div></div>'+
+    '<div class="live-ticker"><span class="dotg"></span><span class="tk" id="tkTxt">…</span></div>';
+  if(cur>=4){
+    html+='<div class="delivered-banner"><div><b>🎉 Delivered!</b><div style="font-size:13.5px;opacity:.9">Hope you love your green haul. Rate your products to earn bonus points.</div></div><button class="rateb" type="button" data-toast="Thanks for rating! +20 Green Points 🌱 (demo)">Rate &amp; earn +20 🌱</button></div>';
+  }
+  html+='<div class="timeline">'+STAGES.map(function(st,i){
     var cls=i<cur?'done':(i===cur?'now done':'');
+    var ts=i<=cur?'<span style="display:block;font-size:12px;color:var(--muted);margin-top:3px">🕐 '+fmtTime(evTime(ord,i))+'</span>':'';
     return '<div class="tl-step '+cls+'">'+
       '<div class="tl-dot">'+(i<=cur?'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M5 13l4 4L19 7"/></svg>':'')+'</div>'+
-      '<div class="tl-body"><b>'+st.t+'</b><span>'+st.s+'</span>'+
-      (i===cur&&cur<4?'<span class="eta">ETA: 1–2 days</span>':'')+
+      '<div class="tl-body"><b>'+st.t+'</b><span>'+st.s+'</span>'+ts+
+      (i===cur&&cur<4?'<span class="eta">ETA: '+etaText(ord)+'</span>':'')+
       (i===cur&&cur===4?'<span class="eta">Delivered ✓</span>':'')+
       '</div></div>';
   }).join('')+'</div>';
-  if(cur<4){
-    html+='<div style="margin-top:22px;display:flex;gap:10px;flex-wrap:wrap">'+
-      '<button class="btn-mini" type="button" id="simAdvance">▶ Simulate next update</button>'+
-      '<button class="btn-mini" type="button" data-go="#/account">All Orders</button></div>';
-  } else {
-    html+='<div style="margin-top:22px"><button class="btn-mini" type="button" data-go="#/account">All Orders</button></div>';
-  }
+  html+='<div class="del-grid">'+
+    '<div class="del"><b>📍 Delivery Address</b><div class="line">'+esc(ad.name||'—')+'</div><div class="line">'+esc(ad.line||'Address on file')+'</div><div class="muted">'+esc(ad.pin||'')+' '+esc(ad.city||'')+(ad.phone?' · '+esc(ad.phone):'')+'</div></div>'+
+    '<div class="del"><b>🗓 Delivery Slot</b><div class="line">'+esc(ord.slot||'Standard 2–5 days')+'</div><div class="muted">Payment: '+esc(ord.pay||'UPI')+' · Order total '+inr(ord.total)+'</div></div>'+
+    '<div class="del"><b>🚚 Delivery Partner</b><div class="line">'+esc((ord.partner&&ord.partner.name)||'Will be allotted after shipping')+'</div>'+(ord.partner?'<div class="muted">'+esc(ord.partner.veh)+' · '+esc(ord.partner.phone)+'</div><button class="callb" type="button" data-toast="Calling partner (demo call)…">📞 Call partner</button>':'<div class="muted">Track updates will appear here live</div>')+'</div>'+
+    '<div class="del"><b>💬 Need help?</b><div class="line">9 AM–7 PM · hello@mygreenstore.in</div><div class="muted">7-day returns · refunds in 3–5 days</div><button class="callb" type="button" data-toast="Support ticket opened (demo)…">Raise an issue</button></div>'+
+  '</div>';
+  html+='<div style="margin:18px 22px 24px;display:flex;gap:10px;flex-wrap:wrap">'+
+    (cur<4?'<button class="btn-mini" type="button" id="simAdvance">▶ Simulate next update</button>':'')+
+    '<button class="btn-mini" type="button" data-go="#/account">All Orders</button>'+
+    '<button class="btn-mini" type="button" id="trackRefr">↻ Refresh</button>'+
+  '</div></div>';
   res.innerHTML=html;
+  /* animate route from 0 -> stage position */
+  setTimeout(function(){
+    var f=$('#rtFill'), tr=$('#rtTruck');
+    if(f) f.style.width=Math.max(0,POS[cur]-4)+'%';
+    if(tr) tr.style.left=POS[cur]+'%';
+  },90);
+  /* live ticker */
+  var tickI=0;
+  function paint(){
+    var el=$('#tkTxt'); if(!el) return;
+    var m=(tickI%2?TICKS2:TICKS)[Math.min(4,Math.max(0,cur))];
+    el.textContent=m[0]+' '+m[1];
+  }
+  paint();
+  window.__tickT=setInterval(function(){
+    var el=$('#tkTxt'); if(!el){ clearInterval(window.__tickT); return; }
+    tickI++;
+    el.style.opacity=0;
+    setTimeout(function(){ paint(); var e2=$('#tkTxt'); if(e2) e2.style.opacity=1; },220);
+  },3500);
+  /* live ETA countdown */
+  window.__etaT=setInterval(function(){
+    var el=$('#etaLeft'); if(!el){ clearInterval(window.__etaT); return; }
+    el.textContent=etaText(ord);
+  },1000);
+  /* auto-advance while watching (the "live" feel) */
+  if(cur<4){
+    window.__autoT=setInterval(function(){
+      if(state.view!=='track'){ clearInterval(window.__autoT); return; }
+      if(advanceStage(ord)) renderTrack(ord.id);
+    },9000);
+  }
   var adv=$('#simAdvance');
-  if(adv) adv.addEventListener('click',function(){
-    ord.stage=Math.min(4,(ord.stage||0)+1);
-    save('mgs_orders', state.orders);
-    renderTrack(ord.id);
-    toast('Status updated — '+stages[ord.stage].t);
-  });
+  if(adv) adv.addEventListener('click',function(){ if(advanceStage(ord)) renderTrack(ord.id); });
+  var rf=$('#trackRefr');
+  if(rf) rf.addEventListener('click',function(){ renderTrack(ord.id); toast('Live status refreshed ↻'); });
 }
 
 function route(){
@@ -1962,6 +2497,12 @@ function route(){
     showView('track');
     setMobileHeader('track');
     renderTrack(state.trackId||'');
+    return;
+  } else if(h==='#/login'){
+    showView('login'); setMobileHeader('login'); renderLogin();
+    return;
+  } else if(h==='#/checkout'){
+    showView('checkout'); setMobileHeader('checkout'); renderCheckout();
     return;
   } else if(h==='#/contact'){
     showView('home');
@@ -2242,41 +2783,25 @@ document.addEventListener('click',function(e){
   }
   var trackGo=t.closest('[data-track]');
   if(trackGo){
+    $('#overlay').classList.remove('on'); $('#okModal').classList.remove('on');
     state.trackId=trackGo.getAttribute('data-track');
     location.hash='#/track';
     return;
   }
   if(t.closest('#checkoutBtn')){
     if(!cartCount()){ toast('Your cart is empty'); return; }
-    var oid='#MGS-'+String(Math.floor(100000+Math.random()*900000));
-    var oSub=cartTotal();
-    var oDisc=promoDisc(oSub)+pointsDisc(oSub);
-    var oShip=oSub>=499?0:49;
-    var oTot=Math.max(0,oSub-oDisc+oShip);
-    var oPts=Math.max(5,Math.floor(oTot/10));
-    var oItems=[];
-    for(var ok in state.cart){
-      var op=byId(ok);
-      if(op) oItems.push({n:op.n,q:state.cart[ok],p:op.pr,img:op.img,id:op.id});
-    }
-    state.orders.unshift({
-      id:oid, date:new Date().toISOString(), total:oTot, pts:oPts,
-      items:oItems, stage:0
-    });
-    if(state.orders.length>20) state.orders.length=20;
-    state.points+=oPts;
-    save('mgs_orders', state.orders);
-    save('mgs_points', state.points);
-    $('#okOid').textContent=oid;
-    $('#okTitle').textContent='Order Placed! 🎉';
-    $('#okMsg').innerHTML='Total '+inr(oTot)+' · you earned <b style="color:var(--green)">+'+oPts+' Green Points</b> 🌱';
-    $('#overlay').classList.add('on'); $('#okModal').classList.add('on');
-    state.cart={}; state.promo=null; state.usePoints=false; syncCart();
+    if(!state.user){ state.loginThen='#/checkout'; toast('Sign in to place your order'); location.hash='#/login'; return; }
+    location.hash='#/checkout';
     return;
   }
   if(t.closest('#okClose')){
     $('#overlay').classList.remove('on'); $('#okModal').classList.remove('on');
     if(state.view==='cart') renderCart();
+    return;
+  }
+  if(t.closest('#okTrack')){
+    $('#overlay').classList.remove('on'); $('#okModal').classList.remove('on');
+    location.hash='#/track';
     return;
   }
   if(t.closest('#okHome')){
@@ -2393,6 +2918,8 @@ function buildFilterCats(){
    INIT
 ========================================================= */
 document.addEventListener('DOMContentLoaded',function(){
+  seedDemoUser();
+  seedDemoOrder();
   buildNav();
   buildRail();
   buildCircles();
@@ -2408,10 +2935,46 @@ document.addEventListener('DOMContentLoaded',function(){
       renderTrack(($('#trackIn').value||'').trim());
     }
   });
+  /* ---- auth / checkout / profile controls ---- */
+  document.addEventListener('click',function(e){
+    var t=e.target;
+    if(!t||!t.closest) return;
+    if(t.closest('#tabSign')){ showAuthTab('sign'); return; }
+    if(t.closest('#tabReg')){ showAuthTab('reg'); return; }
+    if(t.closest('#goReg')){ showAuthTab('reg'); return; }
+    if(t.closest('#goSign')){ showAuthTab('sign'); return; }
+    if(t.closest('#demoFill')){
+      showAuthTab('sign');
+      $('#lgEmail').value=DEMO_EMAIL; $('#lgPass').value=DEMO_PASS; $('#lgErr').textContent='';
+      toast('Demo credentials filled — hit Sign In ▶'); return;
+    }
+    if(t.closest('#demoQuick')){ state.pendingDemo=true; location.hash='#/login'; return; }
+    if(t.closest('#logoutBtn')){ logout(); return; }
+    if(t.closest('#editProfBtn')||t.closest('#addrManage')){ openProfile(); return; }
+    if(t.closest('#profCancel')){ $('#profCard').classList.add('hidden'); return; }
+    if(t.closest('#placeOrderBtn')){ placeOrderFromForm(); return; }
+    if(t.closest('#trackLatest')){ if(state.orders.length){ state.trackId=state.orders[0].id; renderTrack(state.trackId); } return; }
+    var slot=t.closest('#coSlots .opt');
+    if(slot){
+      $$('#coSlots .opt').forEach(function(x){ x.classList.remove('on'); });
+      slot.classList.add('on'); state.coSlot=slot.getAttribute('data-slot'); return;
+    }
+    var pay=t.closest('#coPays .opt');
+    if(pay){
+      $$('#coPays .opt').forEach(function(x){ x.classList.remove('on'); });
+      pay.classList.add('on'); state.coPay=pay.getAttribute('data-pay'); return;
+    }
+  });
+  document.addEventListener('submit',function(e){
+    var f=e.target;
+    if(f.id==='loginForm'){ e.preventDefault(); doLogin(); return; }
+    if(f.id==='regForm'){ e.preventDefault(); doRegister(); return; }
+    if(f.id==='profForm'){ e.preventDefault(); saveProfile(); return; }
+  });
   window.addEventListener('hashchange',route);
   route();
 });
 </script>
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6d460144a6d5976',t:'MTc5NzgyOTc3Mw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6d460144a6d5976',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6d4885a8a3dd14f',t:'MTc5NzgzMTQyMw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6d4885a8a3dd14f',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
 </body>
 </html>
