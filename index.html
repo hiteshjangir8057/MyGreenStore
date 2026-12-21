@@ -881,6 +881,53 @@ html{scroll-behavior:smooth}
 .pin-info{margin-top:14px;background:var(--green-xl);border:1.5px dashed #bfe3cd;border-radius:12px;padding:11px 14px;font-size:13px;color:#2f5b41;display:grid;gap:6px}
 .pin-x{position:absolute;top:10px;right:12px;width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,.94);box-shadow:0 3px 10px rgba(0,0,0,.18);font-size:15px;font-weight:800;color:#333;z-index:2;transition:transform .2s cubic-bezier(.34,1.56,.64,1),background .2s}
 .pin-x:hover{transform:rotate(90deg) scale(1.06);background:#fff}
+
+/* ===== PAGE HEAD (orders / categories) ===== */
+.pg-head{padding-top:4px}
+.pg-head h1{font-size:29px;font-weight:900;margin-top:6px}
+.pg-head .sub{color:var(--muted);font-size:14.5px;margin-top:6px}
+@media(max-width:767px){.pg-head h1{font-size:22px}.pg-head .sub{font-size:13.5px}}
+/* ===== CATEGORIES PAGE ===== */
+.catpg-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:20px}
+@media(max-width:1024px){.catpg-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:767px){.catpg-grid{grid-template-columns:repeat(2,1fr);gap:13px}}
+.catpg-card{display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;background:#fff;border:1.5px solid var(--border);border-radius:18px;padding:22px 14px 18px;cursor:pointer;transition:transform .22s cubic-bezier(.34,1.56,.64,1),box-shadow .25s ease,border-color .25s ease}
+.catpg-card:hover{transform:translateY(-6px);box-shadow:0 16px 34px rgba(11,82,38,.14);border-color:#cfe7d9}
+.catpg-card:active{transform:scale(.96)}
+.cpc-img{width:98px;height:98px;border-radius:50%;overflow:hidden;background:var(--peach);border:3px solid #eaf6ee;transition:border-color .3s,transform .3s cubic-bezier(.34,1.56,.64,1)}
+.catpg-card:hover .cpc-img{border-color:var(--green);transform:scale(1.07) rotate(-3deg)}
+.cpc-img img{width:100%;height:100%;object-fit:cover}
+.catpg-card b{font-size:14.5px;line-height:1.3;color:#222}
+.cpc-n{font-size:12.5px;color:var(--green);font-weight:800}
+/* ===== MY ORDERS PAGE ===== */
+.ord-card{background:#fff;border:1.5px solid var(--border);border-radius:16px;padding:17px 19px;margin-bottom:15px;transition:box-shadow .25s ease,transform .22s ease,border-color .25s;animation:secIn .45s cubic-bezier(.22,.9,.3,1) backwards}
+.ord-card:hover{box-shadow:0 12px 28px rgba(11,82,38,.11);transform:translateY(-3px);border-color:#cfe7d9}
+.ord-top{display:flex;align-items:center;gap:11px;flex-wrap:wrap}
+.ord-top .oid{font-weight:900;font-size:15.5px}
+.ord-meta{font-size:13px;color:var(--muted);margin-top:8px}
+.ord-thumbs{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.ord-thumbs img{width:52px;height:52px;border-radius:11px;object-fit:cover;background:var(--peach);border:1.5px solid var(--border)}
+.ord-thumbs .more{width:52px;height:52px;border-radius:11px;background:var(--green-xl);color:var(--green);font-weight:900;font-size:13px;display:flex;align-items:center;justify-content:center;border:1.5px dashed #bfe3cd}
+.ord-prog{height:8px;background:#edf1ee;border-radius:8px;overflow:hidden;margin-top:12px}
+.ord-prog .fill{height:100%;background:linear-gradient(90deg,#1a7a3c,#37c26e);border-radius:8px;box-shadow:0 0 8px rgba(55,194,110,.5)}
+.ord-foot{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:13px}
+/* ===== ACCOUNT — tidy & colorful (redesigned) ===== */
+.acct-hero{padding:24px 28px;border-radius:16px;gap:18px}
+.acct-hero .av{width:64px;height:64px;font-size:26px;border-width:2.5px}
+.acct-hero h1{font-size:23px}
+.acct-hero p{font-size:13.5px}
+.acct-hero .pts{padding:12px 18px;border-radius:13px}
+.acct-hero .pts b{font-size:24px}
+.acct-hero .pts span{font-size:12.5px}
+.acct-grid{gap:14px;margin-top:18px}
+.acct-card{padding:17px 17px 15px;border-radius:14px}
+.acct-card .ic{width:40px;height:40px;border-radius:11px;margin-bottom:11px}
+.acct-card .ic svg{width:20px;height:20px}
+.acct-card h3{font-size:15px;margin-bottom:4px}
+.acct-card p{font-size:12.5px;line-height:1.45;min-height:36px}
+.acct-card .go{font-size:13px;font-weight:800}
+@media(min-width:1100px){.acct-grid{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:767px){.acct-grid{grid-template-columns:repeat(2,1fr);gap:11px}.acct-card{padding:15px 13px 13px}.acct-card h3{font-size:14px}.acct-card p{font-size:12px;min-height:34px}.acct-hero{padding:20px 16px}.acct-hero h1{font-size:20px}.acct-hero .av{width:54px;height:54px;font-size:22px}}
 </style>
 </head>
 <body>
@@ -902,7 +949,7 @@ html{scroll-behavior:smooth}
       <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M14 8.5V6.8c0-.8.2-1.3 1.4-1.3H17V2.5h-2.6C11.4 2.5 10 4.2 10 6.5v2H8v3h2v9.5h4V11.5h2.7l.3-3H14z"/></svg></a>
       <a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12s0-3.3-.4-4.8c-.2-.9-.9-1.5-1.7-1.7C18.3 5 12 5 12 5s-6.3 0-7.9.5c-.8.2-1.5.8-1.7 1.7C2 8.7 2 12 2 12s0 3.3.4 4.8c.2.9.9 1.5 1.7 1.7C5.7 19 12 19 12 19s6.3 0 7.9-.5c.8-.2 1.5-.8 1.7-1.7.4-1.5.4-4.8.4-4.8zM10 15V9l5.2 3L10 15z"/></svg></a>
       <a href="https://wa.me/" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.2-1.4A10 10 0 1012 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.8-2.9-1.2-4.7-4.2-4.9-4.4-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.1.3.6 1.1 1.4 1.8 1 .9 1.8 1.1 2 1.2.3.1.4.1.6-.1l.8-1c.2-.2.4-.2.6-.1l1.9.9c.2.1.4.2.4.3.1.2.1.7-.1 1.3z"/></svg></a>
-      <a href="/cdn-cgi/l/email-protection#bfd7dad3d3d0ffd2c6d8cddadad1cccbd0cdda91d6d1" aria-label="Email"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 7l8.5 6 8.5-6"/></svg></a>
+      <a href="/cdn-cgi/l/email-protection#553d3039393a15382c322730303b26213a27307b3c3b" aria-label="Email"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 7l8.5 6 8.5-6"/></svg></a>
     </div>
     <div class="mid">Free shipping on orders above ₹499 · Code: GREEN10</div>
     <div class="right">
@@ -1090,7 +1137,7 @@ html{scroll-behavior:smooth}
             <div class="info">
               <b>Free Delivery</b> On orders above ₹499 · select pincodes
               <br><br><b>Need help?</b>
-              <a href="/cdn-cgi/l/email-protection#cca4a9a0a0a38ca1b5abbea9a9a2bfb8a3bea9e2a5a2" style="color:var(--green);font-weight:700"><span class="__cf_email__" data-cfemail="4028252c2c2f002d39273225252e33342f32256e292e">[email&#160;protected]</span></a>
+              <a href="/cdn-cgi/l/email-protection#acc4c9c0c0c3ecc1d5cbdec9c9c2dfd8c3dec982c5c2" style="color:var(--green);font-weight:700"><span class="__cf_email__" data-cfemail="cfa7aaa3a3a08fa2b6a8bdaaaaa1bcbba0bdaae1a6a1">[email&#160;protected]</span></a>
             </div>
           </aside>
           <div class="prods">
@@ -1132,7 +1179,7 @@ html{scroll-behavior:smooth}
         <div class="av">G</div>
         <div>
           <h1>Green Gardener</h1>
-          <p><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="4f222a222d2a3d0f2236283d2a2a213c3b203d2a612621">[email&#160;protected]</a> · +91 98••• ••210</p>
+          <p><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="ed8088808f889fad80948a9f8888839e99829f88c38483">[email&#160;protected]</a> · +91 98••• ••210</p>
         </div>
         <div class="pts"><b id="acctPts">0</b><span>🌱 Green Points · worth <span id="acctPtsVal">₹0</span></span></div>
       </div>
@@ -1141,7 +1188,7 @@ html{scroll-behavior:smooth}
         <div class="acct-card c-blue">
           <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5l8-4 8 4v9l-8 4-8-4z"/><path d="M4 7.5l8 4 8-4"/><path d="M12 11.5v9"/></svg></div>
           <h3>My Orders</h3><p id="acctOrderLine">No orders yet</p>
-          <button class="go" type="button" data-go="#/account" data-scroll="ordersSec">View Orders →</button>
+          <button class="go" type="button" data-go="#/orders">View Orders →</button>
         </div>
         <div class="acct-card c-green">
           <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v10H3z"/><path d="M14 10h4l3 3v4h-7z"/><circle cx="7" cy="18" r="1.7"/><circle cx="17.5" cy="18" r="1.7"/></svg></div>
@@ -1175,12 +1222,36 @@ html{scroll-behavior:smooth}
         </div>
         <div class="acct-card c-indigo">
           <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0116 0v2"/><rect x="3" y="13" width="4" height="7" rx="2"/><rect x="17" y="13" width="4" height="7" rx="2"/><path d="M20 19v1a3 3 0 01-3 3h-3"/></svg></div>
-          <h3>Help &amp; Support</h3><p>9 AM–7 PM · <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="9ff7faf3f3f0dff2e6f8edfafaf1ecebf0edfab1f6f1">[email&#160;protected]</a></p>
-          <a class="go" href="/cdn-cgi/l/email-protection#d5bdb0b9b9ba95b8acb2a7b0b0bba6a1baa7b0fbbcbb">Contact Us →</a>
+          <h3>Help &amp; Support</h3><p>9 AM–7 PM · <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="0f676a6363604f6276687d6a6a617c7b607d6a216661">[email&#160;protected]</a></p>
+          <a class="go" href="/cdn-cgi/l/email-protection#a5cdc0c9c9cae5c8dcc2d7c0c0cbd6d1cad7c08bcccb">Contact Us →</a>
         </div>
       </div>
-      <div class="sechead" style="margin-top:34px" id="ordersSec"><h2>Order Records</h2></div>
+      <div class="sechead" style="margin-top:30px" id="ordersSec"><h2>Recent Orders</h2><button class="viewall" type="button" data-go="#/orders">View All <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button></div>
       <div class="orders-list" id="ordersList"></div>
+    </div>
+  </div>
+
+  <!-- MY ORDERS (separate page) -->
+  <div class="view" id="view-orders">
+    <div class="cart-page">
+      <div class="pg-head">
+        <div class="crumbs"><button type="button" data-go="#/" style="color:var(--green);font-weight:700">Home</button> › <b>My Orders</b></div>
+        <h1>My Orders</h1>
+        <div class="sub" id="ordSub">Track, manage &amp; reorder your past orders</div>
+      </div>
+      <div id="ordersBody"></div>
+    </div>
+  </div>
+
+  <!-- CATEGORIES (separate page) -->
+  <div class="view" id="view-categories">
+    <div class="cart-page">
+      <div class="pg-head">
+        <div class="crumbs"><button type="button" data-go="#/" style="color:var(--green);font-weight:700">Home</button> › <b>Categories</b></div>
+        <h1>Shop by Category</h1>
+        <div class="sub">Pick a category — soil, compost, minerals, saplings &amp; more</div>
+      </div>
+      <div class="catpg-grid" id="catpgGrid"></div>
     </div>
   </div>
 
@@ -1204,7 +1275,7 @@ html{scroll-behavior:smooth}
           <button class="btn-block" type="submit">Sign In →</button>
           <div class="demo-box">
             <b>🎬 Demo account</b><br>
-            <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="bfdbdad2d0ffd2c6d8cddadad1cccbd0cdda91d6d1">[email&#160;protected]</a> · demo123
+            <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="83e7e6eeecc3eefae4f1e6e6edf0f7ecf1e6adeaed">[email&#160;protected]</a> · demo123
             <button type="button" id="demoFill">Fill demo credentials</button>
           </div>
           <div class="auth-alt">New here? <button type="button" class="lnkbtn" id="goReg">Create an account</button></div>
@@ -1292,6 +1363,7 @@ html{scroll-behavior:smooth}
   <!-- CART -->
   <div class="view" id="view-cart">
     <div class="cart-page">
+      <div class="crumbs"><button type="button" data-go="#/" style="color:var(--green);font-weight:700">Home</button> › <b>Cart</b></div>
       <h1>Your Cart</h1>
       <div class="sub" id="cartSub"></div>
       <div id="cartBody"></div>
@@ -1311,7 +1383,7 @@ html{scroll-behavior:smooth}
           <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M14 8.5V6.8c0-.8.2-1.3 1.4-1.3H17V2.5h-2.6C11.4 2.5 10 4.2 10 6.5v2H8v3h2v9.5h4V11.5h2.7l.3-3H14z"/></svg></a>
           <a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12s0-3.3-.4-4.8c-.2-.9-.9-1.5-1.7-1.7C18.3 5 12 5 12 5s-6.3 0-7.9.5c-.8.2-1.5.8-1.7 1.7C2 8.7 2 12 2 12s0 3.3.4 4.8c.2.9.9 1.5 1.7 1.7C5.7 19 12 19 12 19s6.3 0 7.9-.5c.8-.2 1.5-.8 1.7-1.7.4-1.5.4-4.8.4-4.8zM10 15V9l5.2 3L10 15z"/></svg></a>
           <a href="https://wa.me/" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.2-1.4A10 10 0 1012 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.8-2.9-1.2-4.7-4.2-4.9-4.4-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.1.3.6 1.1 1.4 1.8 1 .9 1.8 1.1 2 1.2.3.1.4.1.6-.1l.8-1c.2-.2.4-.2.6-.1l1.9.9c.2.1.4.2.4.3.1.2.1.7-.1 1.3z"/></svg></a>
-          <a href="/cdn-cgi/l/email-protection#e38b868f8f8ca38e9a849186868d90978c9186cd8a8d" aria-label="Email"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 7l8.5 6 8.5-6"/></svg></a>
+          <a href="/cdn-cgi/l/email-protection#87efe2ebebe8c7eafee0f5e2e2e9f4f3e8f5e2a9eee9" aria-label="Email"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 7l8.5 6 8.5-6"/></svg></a>
         </div>
       </div>
       <div><h4>Shop</h4><ul id="fShop"></ul></div>
@@ -1330,12 +1402,12 @@ html{scroll-behavior:smooth}
         <li><button type="button" data-toast="Blog coming soon!">Blog</button></li>
         <li><button type="button" data-toast="Gardening services in select cities">Gardening Services</button></li>
         <li><button type="button" data-toast="Bulk orders: hello@mygreenstore.in">Bulk Orders</button></li>
-        <li><a href="/cdn-cgi/l/email-protection#fd9598919192bd90849a8f9898938e89928f98d39493">Contact Us</a></li>
+        <li><a href="/cdn-cgi/l/email-protection#731b161f1f1c331e0a140116161d00071c01165d1a1d">Contact Us</a></li>
       </ul></div>
     </div>
     <div class="fbot">
       <span>© 2026 mygreenstore. All rights reserved.</span>
-      <span>Organic &amp; chemical-free · Support 9 AM–7 PM · <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="4e262b2222210e2337293c2b2b203d3a213c2b602720">[email&#160;protected]</a></span>
+      <span>Organic &amp; chemical-free · Support 9 AM–7 PM · <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="f69e939a9a99b69b8f91849393988582998493d89f98">[email&#160;protected]</a></span>
     </div>
   </div>
 </footer>
@@ -1358,14 +1430,14 @@ html{scroll-behavior:smooth}
   <button type="button" data-go="#/c/all" data-bn="shop">
     <span class="bi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9l1.6-5h12.8L20 9"/><path d="M5 9v10.5h14V9"/><path d="M9.5 19.5V14h5v5.5"/></svg></span><span class="bl">Shop</span>
   </button>
-  <button type="button" data-go="#/" data-bn="cat" data-scroll="catsec">
+  <button type="button" data-go="#/categories" data-bn="cat">
     <span class="bi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg></span><span class="bl">Category</span>
   </button>
   <button type="button" data-go="#/cart" data-bn="cart">
     <span class="bi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 8h13l-1 12.5h-11L5.5 8z"/><path d="M9 8V6.5a3 3 0 016 0V8"/></svg></span><span class="bl">Cart</span>
     <span class="nb" id="bnavCart">0</span>
   </button>
-  <button type="button" data-go="#/account" data-bn="orders" data-scroll="ordersSec">
+  <button type="button" data-go="#/orders" data-bn="orders">
     <span class="bi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5l8-4 8 4v9l-8 4-8-4z"/><path d="M4 7.5l8 4 8-4"/><path d="M12 11.5v9"/></svg></span><span class="bl">Orders</span>
   </button>
   <button type="button" data-go="#/track" data-bn="delivery">
@@ -1643,7 +1715,7 @@ function syncCart(){
   var bar=$('#cartBar');
   if(bar){
     if(n>0){
-      bar.classList.add('on');
+      if(state.view!=='cart') bar.classList.add('on'); else bar.classList.remove('on');
       var bc=$('#cartBarCount'); if(bc) bc.textContent=n;
       var bt=$('#cartBarTotal'); if(bt) bt.textContent=inr(cartTotal());
       var bx=$('#cartBarTxt'); if(bx) bx.textContent=(n===1?'item':'items');
@@ -2112,6 +2184,26 @@ function setMobileHeader(mode,title){
       '<button class="backb" type="button" data-go="#/cart" aria-label="Back"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>'+
       '<div class="ptitle">Checkout</div><div style="width:38px"></div>'+
     '</div><div style="height:12px"></div>';
+  } else if(mode==='orders'){
+    el.innerHTML='<div class="row1">'+
+      '<button class="backb" type="button" data-go="#/account" aria-label="Back to account">'+
+        '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>'+
+      '</button>'+
+      '<div class="ptitle">My Orders</div>'+
+      '<div class="mact"><button type="button" data-go="#/" aria-label="Home">'+
+        '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>'+
+      '</button></div>'+
+    '</div><div style="height:12px"></div>';
+  } else if(mode==='categories'){
+    el.innerHTML='<div class="row1">'+
+      '<button class="backb" type="button" data-go="#/" aria-label="Back home">'+
+        '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>'+
+      '</button>'+
+      '<div class="ptitle">Categories</div>'+
+      '<div class="mact"><button type="button" data-go="#/" aria-label="Home">'+
+        '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>'+
+      '</button></div>'+
+    '</div><div style="height:12px"></div>';
   }
   var __pin=load('mgs_pin','');
   if(__pin){ $$('.pin').forEach(function(el){ el.textContent=__pin; }); }
@@ -2132,9 +2224,15 @@ function bindMSearch(){
 function showView(name){
   state.view=name;
   if(name!=='track'){ clearInterval(window.__autoT); clearInterval(window.__tickT); clearInterval(window.__etaT); }
+  /* cart page is a standalone page: floating bar steps aside */
+  var __cb=document.getElementById('cartBar');
+  if(__cb){
+    if(name==='cart') __cb.classList.remove('on');
+    else if(cartCount()>0) __cb.classList.add('on');
+  }
   $$('.view').forEach(function(v){ v.classList.toggle('on', v.id==='view-'+name); });
   /* bnav active */
-  var map={home:'home',cat:'cat',pdp:'shop',cart:'cart',account:'meera',track:'delivery',login:'meera',checkout:'cart'};
+  var map={home:'home',cat:'shop',categories:'cat',pdp:'shop',cart:'cart',orders:'orders',account:'meera',track:'delivery',login:'meera',checkout:'cart'};
   $$('#bnav button').forEach(function(b){
     b.classList.toggle('active', b.getAttribute('data-bn')===(map[name]||'home'));
   });
@@ -2173,7 +2271,7 @@ function renderAccount(){
   var wl=$('#acctWishLine');
   if(wl) wl.textContent=state.wish.length+' saved item'+(state.wish.length===1?'':'s');
   var ol=$('#acctOrderLine');
-  if(ol){ ol.textContent=state.orders.length?(state.orders.length+' order'+(state.orders.length===1?'':'s')+' · tap to view history'):'No orders yet — start shopping!'; }
+  if(ol){ ol.textContent=state.orders.length?(state.orders.length+' order'+(state.orders.length===1?'':'s')+' · open My Orders page'):'No orders yet — start shopping!'; }
   var al=$('#acctAddrLine');
   if(al){ al.textContent=(u&&u.addr&&u.addr.line)?(u.addr.line.split(',')[0]+' · '+(u.addr.pin||'—')+', '+(u.addr.city||'')+' — default'):'No saved address — add it via Edit Profile'; }
   var stages=['Order Placed','Packed','Shipped','Out for Delivery','Delivered'];
@@ -2187,7 +2285,8 @@ function renderAccount(){
     list.innerHTML='<div class="empty-cart" style="padding:40px 10px"><div class="big">📦</div><h2>No orders yet</h2><p>Your order records will appear here.</p><button class="btn-add" style="display:inline-flex" type="button" data-go="#/c/all">Start Shopping</button></div>';
     return;
   }
-  list.innerHTML=state.orders.map(function(o){
+  var recent=state.orders.slice(0,2);
+  list.innerHTML=recent.map(function(o){
     var st=o.stage||0;
     var cls=st>=4?'done':(st>=2?'ship':'');
     var pill='<span class="pill '+cls+'">'+stages[st]+'</span>';
@@ -2199,7 +2298,7 @@ function renderAccount(){
         '<button class="btn-mini" type="button" data-track="'+esc(o.id)+'">Track</button>'+
       '</div>'+
     '</div>';
-  }).join('');
+  }).join('')+'<div style="text-align:center;margin-top:16px"><button class="btn-mini" type="button" data-go="#/orders">Open My Orders &#8594;</button></div>';
   syncBnavAv();
 }
 
@@ -2611,6 +2710,57 @@ function syncBnavAv(){
     lab.textContent='Account';
   }
 }
+function renderOrders(){
+  var el=document.getElementById('ordersBody'); if(!el) return;
+  var sub=document.getElementById('ordSub');
+  if(!state.user){
+    if(sub) sub.textContent='Sign in to view your complete order history';
+    el.innerHTML='<div class="empty-cart" style="padding:44px 10px"><div class="big">&#128274;</div><h2>Sign in to see your orders</h2><p>Your order history, tracking &amp; bills live in your account.</p><button class="btn-add" style="display:inline-flex" type="button" data-go="#/login">Sign In / Register</button></div>';
+    return;
+  }
+  if(sub) sub.textContent=state.orders.length?(state.orders.length+' order'+(state.orders.length===1?'':'s')+' · live tracking, reorder & bills'):'When you place an order it appears here';
+  if(!state.orders.length){
+    el.innerHTML='<div class="empty-cart" style="padding:44px 10px"><div class="big">&#128230;</div><h2>No orders yet</h2><p>Order fresh organic plants, soil &amp; more — track them here live.</p><button class="btn-add" style="display:inline-flex" type="button" data-go="#/c/all">Start Shopping</button></div>';
+    return;
+  }
+  var stages=['Order Placed','Packed','Shipped','Out for Delivery','Delivered'];
+  el.innerHTML=state.orders.map(function(o){
+    var st=o.stage||0;
+    var cls=st>=4?'done':(st>=2?'ship':'');
+    var d=new Date(o.date);
+    var ds=d.toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'});
+    var thumbs=o.items.slice(0,4).map(function(it){ return '<img src="'+it.img+'" alt="" loading="lazy">'; }).join('');
+    if(o.items.length>4) thumbs+='<span class="more">+'+(o.items.length-4)+'</span>';
+    var pct=Math.round(st/4*100);
+    var etaTxt='Delivered &#9989;';
+    if(st<4){
+      if(o.eta){
+        var h=Math.round((new Date(o.eta).getTime()-Date.now())/3600000);
+        etaTxt=h>0?('Arriving in ~'+h+'h'):'Arriving soon';
+      } else etaTxt='Arriving in 1\u20132 days';
+    }
+    return '<div class="ord-card">'+
+      '<div class="ord-top"><span class="oid">'+esc(o.id)+'</span><span class="pill '+cls+'">'+stages[st]+'</span><span class="ord-meta" style="margin-left:auto;margin-top:0">'+ds+'</span></div>'+
+      '<div class="ord-thumbs">'+thumbs+'</div>'+
+      '<div class="ord-meta">'+o.items.length+' item'+(o.items.length===1?'':'s')+' · <b style="color:#222">'+inr(o.total)+'</b> · +'+o.pts+' pts · slot: '+esc(o.slot||'Standard')+' · '+esc(o.pay||'UPI')+'</div>'+
+      '<div class="ord-prog"><div class="fill" style="width:'+pct+'%"></div></div>'+
+      '<div class="ord-meta" style="margin-top:6px;font-size:12.5px">'+etaTxt+' · '+esc(o.addr||'')+'</div>'+
+      '<div class="ord-foot"><button class="btn-mini" type="button" data-track="'+esc(o.id)+'">'+(st<4?'Track Live &#8594;':'View Tracking &#8594;')+'</button>'+
+      '<button class="btn-mini" type="button" data-go="#/c/all">Reorder</button></div>'+
+    '</div>';
+  }).join('');
+}
+function renderCategories(){
+  var el=document.getElementById('catpgGrid'); if(!el) return;
+  var list=CATS.filter(function(c){ return c.slug!=='all'; });
+  el.innerHTML=list.map(function(c){
+    var n=P.filter(function(p){ return p.c===c.slug; }).length;
+    return '<a class="catpg-card" href="#/c/'+c.slug+'">'+
+      '<span class="cpc-img"><img src="'+c.img+'" alt="'+esc(c.name)+'" loading="lazy"></span>'+
+      '<b>'+esc(c.name)+'</b><span class="cpc-n">'+n+' products &#8594;</span>'+
+    '</a>';
+  }).join('');
+}
 function route(){
   var h=location.hash||'#/';
   if(h.indexOf('#/c/')===0){
@@ -2645,6 +2795,16 @@ function route(){
     return;
   } else if(h==='#/checkout'){
     showView('checkout'); setMobileHeader('checkout'); renderCheckout();
+    return;
+  } else if(h==='#/orders'){
+    showView('orders');
+    setMobileHeader('orders');
+    renderOrders();
+    return;
+  } else if(h==='#/categories'){
+    showView('categories');
+    setMobileHeader('categories');
+    renderCategories();
     return;
   } else if(h==='#/contact'){
     showView('home');
@@ -3134,5 +3294,5 @@ document.addEventListener('DOMContentLoaded',function(){
   route();
 });
 </script>
-</body>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6d52dcc1daf976b',t:'MTc5NzgzODE5OQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6d52dcc1daf976b',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
